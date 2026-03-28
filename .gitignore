@@ -1,0 +1,65 @@
+# Django 项目通用 .gitignore
+
+# Python 编译生成的文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+env.local/
+env.*
+
+# 数据库文件
+db.sqlite3
+
+# 前端相关
+frontend/*
+
+# LLM API 相关（包含敏感信息）
+llmapi/apikey.py
+
+# 配置文件（包含敏感信息）
+checkconfig.py
+
+
+
+# 日志文件
+*.log
+check.log
+
+# 编辑器相关
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 备份文件
+*.7z
+*.zip
+*.tar.gz
+
+# 环境变量文件
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS 相关
+Thumbs.db
+.DS_Store
+
+# 其他临时文件
+*.tmp
+*.temp
+
+# 测试相关
+coverage/
+.pytest_cache/
+
+# 构建相关
+build/
+dist/
